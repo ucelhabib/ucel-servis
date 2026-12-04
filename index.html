@@ -2,15 +2,26 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
+<script>/* Cihaz kilidi (04.12.2026): onaysız tarayıcıda hiçbir içerik gösterilmez. */
+(function(){var K='ucel_cihaz',V='c1',H='7b749ff4578f7dd3ec7eefebb0fd6cf152441f693e1a4cf08817aa052cb0dce6';
+function g(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function s(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function ac(){document.title="\u00dc\u00e7el Personel Servisi";var hd=document.head;[['manifest','manifest.json'],['icon','favicon-32.png'],['apple-touch-icon','apple-touch-icon.png']].forEach(function(a){var l=document.createElement('link');l.rel=a[0];l.href=a[1];hd.appendChild(l)});var m=document.createElement('meta');m.name='apple-mobile-web-app-title';m.content="\u00dc\u00e7el Servis";hd.appendChild(m)}
+var q=location.search,hs=location.hash;
+var ok=g(K)===V||g('sb-zzjlsnwdltffumojktpy-auth-token')||g('ucel-servis-oturum')||g('ucel-servis-anahtar')||g('sb_token')||/[?&]a=[^&]{32,}/.test(q)||/access_token=/.test(hs);
+if(ok){s(K,V);ac();return}
+var m=hs.match(/^#cihaz-([A-Za-z0-9]{8,64})$/);
+if(window.stop)window.stop();
+document.documentElement.innerHTML='<head><meta name="robots" content="noindex,nofollow"><title>404</title></head><body style="margin:0;height:100vh;display:flex;align-items:center;justify-content:center;font:15px/1.4 system-ui,Arial,sans-serif;color:#666;background:#fff">404 · Sayfa bulunamadı</body>';
+if(m&&window.crypto&&crypto.subtle&&window.TextEncoder){crypto.subtle.digest('SHA-256',new TextEncoder().encode(m[1])).then(function(b){var x=Array.prototype.map.call(new Uint8Array(b),function(v){return('0'+v.toString(16)).slice(-2)}).join('');if(x===H){s(K,V);location.replace(location.pathname)}})}
+})();</script>
+<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#005791">
-<title>Üçel Personel Servisi</title>
+<title>404</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="manifest" href="manifest.json">
-<link rel="icon" type="image/png" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
 /* Üçel kurumsal kimliği: mavi #005791, turuncu #f17f0a, gri #757873, krem #f8f6f1
