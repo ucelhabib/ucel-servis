@@ -1,8 +1,8 @@
 /* ÜÇEL Personel Servisi — service worker
    Amaç: uygulamanın masaüstüne/telefona kurulabilmesi ve internet yokken
    en azından açılabilmesi. Veri istekleri ASLA önbelleğe alınmaz. */
-const SURUM = 'ucel-servis-v3.7';
-const VARLIKLAR = ['./', './index.html', './rota.html', './manifest.json', './icon-192.png', './icon-512.png'];
+const SURUM = 'ucel-servis-v3.7-logo';
+const VARLIKLAR = ['./', './index.html', './rota.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './apple-touch-icon.png', './favicon-32.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(

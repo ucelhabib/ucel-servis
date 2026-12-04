@@ -1,6 +1,6 @@
 {
-  "name": "ÜÇEL Personel Servisi",
-  "short_name": "ÜÇEL Servis",
+  "name": "Üçel Personel Servisi",
+  "short_name": "Üçel Servis",
   "description": "Üçel Yapısal Çelik personel servisi güzergah planlama ve takip",
   "start_url": "./",
   "scope": "./",
@@ -24,7 +24,7 @@
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "icon-512-maskable.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
