@@ -8,7 +8,7 @@ function g(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function s(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function ac(){document.title="\u00dc\u00e7el Personel Servisi";var hd=document.head;[['manifest','manifest.json'],['icon','favicon-32.png'],['apple-touch-icon','apple-touch-icon.png']].forEach(function(a){var l=document.createElement('link');l.rel=a[0];l.href=a[1];hd.appendChild(l)});var m=document.createElement('meta');m.name='apple-mobile-web-app-title';m.content="\u00dc\u00e7el Servis";hd.appendChild(m)}
 var q=location.search,hs=location.hash;
-var ok=g(K)===V||g('sb-zzjlsnwdltffumojktpy-auth-token')||g('ucel-servis-oturum')||g('ucel-servis-anahtar')||g('sb_token')||/[?&]a=[^&]{32,}/.test(q)||/access_token=/.test(hs);
+var ok=g(K)===V||g('sb-zzjlsnwdltffumojktpy-auth-token')||g('ucel_access')||g('ucel_refresh')||g('ucel-servis-oturum')||g('ucel-servis-anahtar')||g('sb_token')||/[?&]a=[^&]{32,}/.test(q)||/access_token=/.test(hs);
 if(ok){s(K,V);ac();return}
 var m=hs.match(/^#cihaz-([A-Za-z0-9]{8,64})$/);
 if(window.stop)window.stop();
